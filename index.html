@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify Clone - Modern Music Player</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Background particles -->
+    <div class="particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glassmorphism">
+      <div class="nav-content">
+        <div class="brand">
+          <div class="logo-container">
+            <i class="fab fa-spotify"></i>
+          </div>
+          <span class="brand-text">Spotify</span>
+        </div>
+        <div class="nav-links">
+          <a href="#" class="nav-link active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+          </a>
+          <a href="#" class="nav-link">
+            <i class="fas fa-search"></i>
+            <span>Search</span>
+          </a>
+          <a href="#" class="nav-link">
+            <i class="fas fa-list"></i>
+            <span>Library</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-container">
+      <!-- Song List Section -->
+      <div class="song-section glassmorphism">
+        <div class="section-header">
+          <h1 class="gradient-text">🎵 Your Music Collection</h1>
+          <p class="section-subtitle">Discover and enjoy your favorite tracks</p>
+        </div>
+        
+        <div class="songs-grid">
+          <div class="song-card" data-index="0">
+            <div class="song-image-container">
+              <img src="covers/1.jpg" alt="Warriyo - Mortals" class="song-image" />
+              <div class="play-overlay">
+                <i class="fas fa-play play-btn"></i>
+              </div>
+              <div class="audio-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="song-info">
+              <h3 class="song-title">Warriyo - Mortals</h3>
+              <p class="song-artist">NCS Release</p>
+              <span class="song-duration">05:34</span>
+            </div>
+          </div>
+
+          <div class="song-card" data-index="1">
+            <div class="song-image-container">
+              <img src="covers/2.jpg" alt="Cielo - Huma-Huma" class="song-image" />
+              <div class="play-overlay">
+                <i class="fas fa-play play-btn"></i>
+              </div>
+              <div class="audio-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="song-info">
+              <h3 class="song-title">Cielo - Huma-Huma</h3>
+              <p class="song-artist">NCS Release</p>
+              <span class="song-duration">03:34</span>
+            </div>
+          </div>
+
+          <div class="song-card" data-index="2">
+            <div class="song-image-container">
+              <img src="covers/3.jpg" alt="DEAF KEV - Invincible" class="song-image" />
+              <div class="play-overlay">
+                <i class="fas fa-play play-btn"></i>
+              </div>
+              <div class="audio-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="song-info">
+              <h3 class="song-title">DEAF KEV - Invincible</h3>
+              <p class="song-artist">NCS Release</p>
+              <span class="song-duration">04:34</span>
+            </div>
+          </div>
+
+          <div class="song-card" data-index="3">
+            <div class="song-image-container">
+              <img src="covers/4.jpg" alt="Different Heaven & EH!DE" class="song-image" />
+              <div class="play-overlay">
+                <i class="fas fa-play play-btn"></i>
+              </div>
+              <div class="audio-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="song-info">
+              <h3 class="song-title">Different Heaven & EH!DE</h3>
+              <p class="song-artist">NCS Release</p>
+              <span class="song-duration">02:34</span>
+            </div>
+          </div>
+
+          <div class="song-card" data-index="4">
+            <div class="song-image-container">
+              <img src="covers/5.jpg" alt="Janji - Heroes Tonight" class="song-image" />
+              <div class="play-overlay">
+                <i class="fas fa-play play-btn"></i>
+              </div>
+              <div class="audio-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="song-info">
+              <h3 class="song-title">Janji - Heroes Tonight</h3>
+              <p class="song-artist">NCS Release</p>
+              <span class="song-duration">05:34</span>
+            </div>
+          </div>
+
+          <div class="song-card" data-index="5">
+            <div class="song-image-container">
+              <img src="covers/6.jpg" alt="Rabba - Main Rahoon" class="song-image" />
+              <div class="play-overlay">
+                <i class="fas fa-play play-btn"></i>
+              </div>
+              <div class="audio-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="song-info">
+              <h3 class="song-title">Rabba - Main Rahoon</h3>
+              <p class="song-artist">Bollywood Hit</p>
+              <span class="song-duration">04:34</span>
+            </div>
+          </div>
+
+          <div class="song-card" data-index="6">
+            <div class="song-image-container">
+              <img src="covers/7.jpg" alt="Sakhiyaan" class="song-image" />
+              <div class="play-overlay">
+                <i class="fas fa-play play-btn"></i>
+              </div>
+              <div class="audio-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="song-info">
+              <h3 class="song-title">Sakhiyaan</h3>
+              <p class="song-artist">Maninder Buttar</p>
+              <span class="song-duration">01:34</span>
+            </div>
+          </div>
+
+          <div class="song-card" data-index="7">
+            <div class="song-image-container">
+              <img src="covers/8.jpg" alt="Bhula Dena" class="song-image" />
+              <div class="play-overlay">
+                <i class="fas fa-play play-btn"></i>
+              </div>
+              <div class="audio-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="song-info">
+              <h3 class="song-title">Bhula Dena</h3>
+              <p class="song-artist">Aashiqui 2</p>
+              <span class="song-duration">02:34</span>
+            </div>
+          </div>
+
+          <div class="song-card" data-index="8">
+            <div class="song-image-container">
+              <img src="covers/9.jpg" alt="Tumhari Kasam" class="song-image" />
+              <div class="play-overlay">
+                <i class="fas fa-play play-btn"></i>
+              </div>
+              <div class="audio-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="song-info">
+              <h3 class="song-title">Tumhari Kasam</h3>
+              <p class="song-artist">Romantic Hit</p>
+              <span class="song-duration">03:34</span>
+            </div>
+          </div>
+
+          <div class="song-card" data-index="9">
+            <div class="song-image-container">
+              <img src="covers/10.jpg" alt="Na Janna" class="song-image" />
+              <div class="play-overlay">
+                <i class="fas fa-play play-btn"></i>
+              </div>
+              <div class="audio-visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="song-info">
+              <h3 class="song-title">Na Janna</h3>
+              <p class="song-artist">Punjabi Hit</p>
+              <span class="song-duration">04:34</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Now Playing Section -->
+      <div class="now-playing-section glassmorphism">
+        <div class="now-playing-header">
+          <h2 class="gradient-text">🎧 Now Playing</h2>
+        </div>
+        
+        <div class="now-playing-content">
+          <div class="current-song-image">
+            <img id="currentSongImage" src="covers/1.jpg" alt="Current Song" />
+            <div class="pulse-ring"></div>
+            <div class="pulse-ring-2"></div>
+          </div>
+          
+          <div class="song-details">
+            <h3 id="currentSongTitle">Select a song</h3>
+            <p id="currentSongArtist">Artist</p>
+          </div>
+
+          <div class="volume-control">
+            <i class="fas fa-volume-up"></i>
+            <input type="range" id="volumeSlider" min="0" max="100" value="50" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Player -->
+    <div class="bottom-player glassmorphism">
+      <!-- Progress Bar -->
+      <div class="progress-container">
+        <span id="currentTime">0:00</span>
+        <div class="progress-bar-container">
+          <input type="range" id="myProgressBar" min="0" value="0" max="100" />
+          <div class="progress-fill"></div>
+        </div>
+        <span id="totalTime">0:00</span>
+      </div>
+
+      <!-- Controls -->
+      <div class="player-controls">
+        <button class="control-btn" id="shuffle">
+          <i class="fas fa-random"></i>
+        </button>
+        <button class="control-btn" id="previous">
+          <i class="fas fa-step-backward"></i>
+        </button>
+        <button class="control-btn main-play-btn" id="masterPlay">
+          <i class="fas fa-play-circle"></i>
+        </button>
+        <button class="control-btn" id="next">
+          <i class="fas fa-step-forward"></i>
+        </button>
+        <button class="control-btn" id="repeat">
+          <i class="fas fa-redo"></i>
+        </button>
+      </div>
+
+      <!-- Song Info -->
+      <div class="player-song-info">
+        <div class="mini-album-art">
+          <img id="miniAlbumArt" src="covers/1.jpg" alt="Album Art" />
+          <div class="playing-animation">
+            <div class="wave"></div>
+            <div class="wave"></div>
+            <div class="wave"></div>
+          </div>
+        </div>
+        <div class="mini-song-details">
+          <span id="masterSongName">Select a song</span>
+          <span id="masterSongArtist">Artist</span>
+        </div>
+        <button class="like-btn">
+          <i class="far fa-heart"></i>
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
